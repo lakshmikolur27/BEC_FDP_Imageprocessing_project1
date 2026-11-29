@@ -23,7 +23,7 @@ def grayscale(image):
 # 11. COLOR IMAGE
 # --------------------------------------------------
 
-def ColorImage(image):
+def colorimage(image):
     """
     Convert grayscale image into RGB format.
     """
