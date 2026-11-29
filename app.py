@@ -5,7 +5,6 @@ import io
 
 from image_processing import (
     grayscale,
-    RGB,
     blur,
     edge_detection,
     sharpening,
