@@ -101,7 +101,7 @@ if operation == "Blur":
 elif operation == "ColorImage":
 
     st.sidebar.info(
-        "Convert the uploaded image into RGB colour mode."
+        "Convert grayscale image into a coloured image using Pillow."
     )
   
 elif operation == "Sharpening":
