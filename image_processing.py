@@ -1,5 +1,5 @@
 
-from PIL import Image, ImageFilter, ImageEnhance, ImageOps
+from PIL import Image, ImageFilter, ImageEnhance, ImageOps, ImageDraw
 
 
 # --------------------------------------------------
