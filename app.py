@@ -65,7 +65,7 @@ operation = st.sidebar.selectbox(
     [
         "Original",
         "Grayscale",
-        "RGB",
+        "ColorImage",
         "Blur",
         "Edge Detection",
         "Sharpening",
@@ -171,7 +171,7 @@ def apply_processing(image, operation):
         return image.copy()
 
     elif operation == "colorimage":
-        return RGB(image)
+        return colorimage(image)
 
     elif operation == "Grayscale":
         return grayscale(image)
