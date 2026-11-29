@@ -5,7 +5,7 @@ import io
 
 from image_processing import (
     grayscale,
-    colorimage,
+    ColorImage,
     blur,
     edge_detection,
     sharpening,
@@ -98,7 +98,7 @@ if operation == "Blur":
         value=5
     )
 
-elif operation == "colorimage":
+elif operation == "ColorImage":
 
     st.sidebar.info(
         "Convert the uploaded image into RGB colour mode."
@@ -170,7 +170,7 @@ def apply_processing(image, operation):
     if operation == "Original":
         return image.copy()
 
-    elif operation == "colorimage":
+    elif operation == "ColorImage":
         return colorimage(image)
 
     elif operation == "Grayscale":
