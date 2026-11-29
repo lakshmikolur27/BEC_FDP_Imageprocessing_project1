@@ -22,13 +22,24 @@ def grayscale(image):
 # --------------------------------------------------
 # 11. COLOR IMAGE
 # --------------------------------------------------
+# GRAYSCALE TO RGB CONVERSION
 
 def colorimage(image):
     """
     Convert grayscale image into RGB format.
+
+    Input:
+        image: PIL Image (grayscale)
+
+    Output:
+        RGB colour mode image.
     """
-    img = image.convert("RGB")
-    return img
+
+    gray_image = ImageOps.grayscale(image)
+
+    rgb_image = gray_image.convert("RGB")
+
+    return rgb_image
 
 # --------------------------------------------------
 # 2. GAUSSIAN BLUR
