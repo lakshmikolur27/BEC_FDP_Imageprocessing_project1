@@ -98,7 +98,7 @@ if operation == "Blur":
         value=5
     )
 
-elif operation == "RGB":
+elif operation == "colorimage":
 
     st.sidebar.info(
         "Convert the uploaded image into RGB colour mode."
@@ -170,7 +170,7 @@ def apply_processing(image, operation):
     if operation == "Original":
         return image.copy()
 
-    elif operation == "RGB":
+    elif operation == "colorimage":
         return RGB(image)
 
     elif operation == "Grayscale":
