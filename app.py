@@ -171,7 +171,7 @@ def apply_processing(image, operation):
         return image.copy()
 
     elif operation == "RGB":
-    return RGB(image)
+        return RGB(image)
 
     elif operation == "Grayscale":
         return grayscale(image)
