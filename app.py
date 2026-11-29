@@ -5,6 +5,7 @@ import io
 
 from image_processing import (
     grayscale,
+    RGB,
     blur,
     edge_detection,
     sharpening,
@@ -64,6 +65,7 @@ operation = st.sidebar.selectbox(
     [
         "Original",
         "Grayscale",
+        "RGB",
         "Blur",
         "Edge Detection",
         "Sharpening",
@@ -96,6 +98,12 @@ if operation == "Blur":
         value=5
     )
 
+elif operation == "RGB":
+
+    st.sidebar.info(
+        "Convert the uploaded image into RGB colour mode."
+    )
+  
 elif operation == "Sharpening":
 
     intensity = st.sidebar.slider(
@@ -161,6 +169,9 @@ def apply_processing(image, operation):
 
     if operation == "Original":
         return image.copy()
+
+    elif operation == "RGB":
+    return RGB(image)
 
     elif operation == "Grayscale":
         return grayscale(image)
