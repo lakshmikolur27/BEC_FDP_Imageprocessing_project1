@@ -211,7 +211,7 @@ if uploaded_file is not None:
 
     try:
 
-        original_image = Image.open(uploaded_file).convert("RGB")
+        original_image = Image.open(uploaded_file)
 
         processed_image = apply_processing(
             original_image,
